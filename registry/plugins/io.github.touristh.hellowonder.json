@@ -31,6 +31,30 @@
       },
       "id": "io.github.touristh.hellowonder",
       "sourceUrl": "https://github.com/TouristH/HelloWonder"
+    },
+    {
+      "name": "HelloWonder",
+      "description": "\u542F\u7528\u540E\u5728 Wonder \u684C\u9762\u663E\u793A\u95EE\u5019\u5361\u7247\uFF0C\u53EF\u5728\u63D2\u4EF6\u8BBE\u7F6E\u4E2D\u4FEE\u6539\u95EE\u5019\u8BED\u3002",
+      "author": "Wonder Launcher contributors",
+      "version": "2.0.1",
+      "apiVersion": 2,
+      "downloadUrl": "https://github.com/TouristH/HelloWonder/releases/download/v2.0.1/io.github.touristh.hellowonder-2.0.1.zip",
+      "sha256": "4b262db1a11c2819dda6ac6536525362a6ebe131f1efd1db001019cd4170b97e",
+      "size": 9715,
+      "configurationSchema": {
+        "version": 1,
+        "fields": [
+          {
+            "key": "greeting",
+            "label": "\u95EE\u5019\u8BED",
+            "type": "string",
+            "default": "Hello, Wonder!",
+            "maxLength": 120
+          }
+        ]
+      },
+      "id": "io.github.touristh.hellowonder",
+      "sourceUrl": "https://github.com/TouristH/HelloWonder"
     }
   ]
 }
