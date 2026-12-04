@@ -6,5 +6,5 @@ This example is licensed under the GNU General Public License, version 3
 only, with the terms in ADDITIONAL_TERMS.md. See LICENSE and BRANDING.md.
 
 To build the example, set the MSBuild property WonderContractsPath to the
-Wonder.Extensibility.Contracts.dll built from https://github.com/TouristH/Wonder-Launcher.
+Wonder.Extensibility.Contracts.dll built from https://github.com/WonderLauncher/Wonder-Launcher.
 The ZIP includes the source and build project under source/.

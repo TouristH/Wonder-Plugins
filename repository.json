@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "name": "Wonder Plugins",
   "sourceUrl": "https://github.com/TouristH/Wonder-Plugins",
-  "launcherUrl": "https://github.com/TouristH/Wonder-Launcher",
+  "launcherUrl": "https://github.com/WonderLauncher/Wonder-Launcher",
   "indexPath": "public/v1/index.json",
   "registryBotLogin": "wonder-registry-bot[bot]",
   "registryBotId": 319601349,
