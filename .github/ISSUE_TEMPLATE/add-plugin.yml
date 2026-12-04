@@ -28,7 +28,7 @@ body:
     id: package
     attributes:
       label: 提交前确认清单
-      description: 请逐项核对已经发布的文件。生成报告和运行 `check-package` 的命令见[插件发布指南](https://github.com/TouristH/Wonder-Plugins/blob/main/CONTRIBUTING.md)。
+      description: 请逐项核对已经发布的文件。生成报告和运行 `check-package` 的命令见[插件发布指南](https://github.com/WonderLauncher/Wonder-Plugins/blob/main/CONTRIBUTING.md)。
       options:
         - label: '我有权发布此插件及随包分发的依赖，并已保留它们要求附带的许可证和版权通知。'
           required: true
