@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "name": "Wonder Plugins",
-  "sourceUrl": "https://github.com/TouristH/Wonder-Plugins",
+  "sourceUrl": "https://github.com/WonderLauncher/Wonder-Plugins",
   "launcherUrl": "https://github.com/WonderLauncher/Wonder-Launcher",
   "indexPath": "public/v1/index.json",
   "registryBotLogin": "wonder-registry-bot[bot]",

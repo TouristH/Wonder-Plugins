@@ -2,7 +2,7 @@
 
 [Wonder Launcher](https://github.com/WonderLauncher/Wonder-Launcher) 的在线插件仓库。作者在自己的 GitHub 仓库发布插件，再通过收录表单提交。维护者可在 Issue 中验证具体版本。
 
-启动器读取 [main/public/v1/index.json](https://raw.githubusercontent.com/TouristH/Wonder-Plugins/main/public/v1/index.json)。同一插件的每个已收录版本都保留下载地址、SHA-256 和独立验证状态。未验证、撤销验证不会阻止下载；客户端首次启用前自行分析插件，用户同意后才运行。
+启动器读取 [main/public/v1/index.json](https://raw.githubusercontent.com/WonderLauncher/Wonder-Plugins/main/public/v1/index.json)。同一插件的每个已收录版本都保留下载地址、SHA-256 和独立验证状态。未验证、撤销验证不会阻止下载；客户端首次启用前自行分析插件，用户同意后才运行。
 
 ## 发布与验证
 

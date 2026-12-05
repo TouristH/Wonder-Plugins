@@ -15,9 +15,9 @@
 
 ## GitHub 配置
 
-正式默认分支为 `main`。仓库所有者 TouristH 可以直接推送。机器人数据变更使用 PR，通过 GitHub Actions 的 `policy` 和 `validate` 后自动合并。
+正式默认分支为 `main`。仓库由 WonderLauncher 组织管理，维护者按分支规则提交。机器人数据变更使用 PR，通过 GitHub Actions 的 `policy` 和 `validate` 后自动合并。
 
-专用 GitHub App 仅需安装到中心仓库，授予 Contents 和 Pull requests 写权限。`registry-bot/sync/*` 和 `registry-bot/review/*` 分支仅允许此 App 写入，App 按 main 的合并规则提交变更。配置：
+在 WonderLauncher 组织下安装专用 GitHub App，仅授权访问 Wonder-Plugins 仓库，并授予 Contents 和 Pull requests 写权限。`registry-bot/sync/*` 和 `registry-bot/review/*` 分支仅允许此 App 写入，App 按 main 的合并规则提交变更。配置：
 
 - Variable：`WONDER_REGISTRY_APP_CLIENT_ID`。
 - Secret：`WONDER_REGISTRY_APP_PRIVATE_KEY`。现有安装迁移时暂可沿用 `NYA_REGISTRY_APP_PRIVATE_KEY`，工作流已显式回退读取；勿将私钥写进代码或日志。
